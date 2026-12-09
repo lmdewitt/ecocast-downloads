@@ -14,41 +14,20 @@
   color: #ffffff;
 }
 
-[aria-label="Category selection"] {
-  border-bottom: 2px solid #dee2e6;
-  gap: 8px;
+/* Custom style for inactive category buttons */
+.btn-outline-primary {
+  color: #ffffff;
+  border-color: #276189;
 }
 
-/* Inactive tabs */
-[aria-label="Category selection"] .btn-outline-primary {
-  color: #495057;
-  background: transparent;
-  border: none;
-  border-bottom: 3px solid transparent;
-  border-radius: 0 !important;
-  margin-bottom: -2px;
-  padding: 0.5rem 1rem;
-  font-weight: 500;
+/* Custom style for active or hovered category buttons */
+.btn-primary,
+.btn-outline-primary:hover {
+  background-color: #1b4965;
+  border-color: #276189;
+  color: #ffffff;
 }
 
-[aria-label="Category selection"] .btn-outline-primary:hover {
-  color: #1b4965;
-  border-bottom-color: #8fb8d0;
-}
-
-/* Active tab */
-[aria-label="Category selection"] .btn-primary,
-[aria-label="Category selection"] .btn-primary:hover,
-[aria-label="Category selection"] .btn-primary:focus {
-  color: #1b4965;
-  background: transparent;
-  border: none;
-  border-bottom: 3px solid #0d98ba; /* Matches your Download button accent */
-  border-radius: 0 !important;
-  margin-bottom: -2px;
-  padding: 0.5rem 1rem;
-  font-weight: 700;
-}
 /* Custom style for inactive download buttons */
 .btn-outline-success {
   color: #ffffff;
