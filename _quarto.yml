@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - "product_files_github.json"
+    - "products/**"
 
 website:
   title: "EcoCast Downloads"
