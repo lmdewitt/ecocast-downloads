@@ -1,1 +1,71 @@
 /* css styles */
+
+/* Custom style for inactive year buttons */
+.btn-outline-secondary {
+  color: #1b4965;
+  border-color: #276189;
+}
+
+/* Custom style for active or hovered year buttons */
+.btn-secondary,
+.btn-outline-secondary:hover {
+  background-color: #1b4965;
+  border-color: #276189;
+  color: #ffffff;
+}
+
+[aria-label="Category selection"] {
+  border-bottom: 2px solid #dee2e6;
+  gap: 8px;
+}
+
+/* Inactive tabs */
+[aria-label="Category selection"] .btn-outline-primary {
+  color: #495057;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0 !important;
+  margin-bottom: -2px;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+}
+
+[aria-label="Category selection"] .btn-outline-primary:hover {
+  color: #1b4965;
+  border-bottom-color: #8fb8d0;
+}
+
+/* Active tab */
+[aria-label="Category selection"] .btn-primary,
+[aria-label="Category selection"] .btn-primary:hover,
+[aria-label="Category selection"] .btn-primary:focus {
+  color: #1b4965;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid #0d98ba; /* Matches your Download button accent */
+  border-radius: 0 !important;
+  margin-bottom: -2px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+}
+/* Custom style for inactive download buttons */
+.btn-outline-success {
+  color: #ffffff;
+  border-color: #276189;
+}
+
+/* Custom style for default, hovered, focused, and active download buttons */
+.btn-success,
+.btn-success:focus,
+.btn-success:active,
+.btn-outline-success:hover {
+  background-color: #0d98ba;
+  border-color: #276189;
+  color: #ffffff;
+}
+
+.btn-success:hover{
+  background-color: #0a7a96;
+}
+
